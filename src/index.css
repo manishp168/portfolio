@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+html,
+body {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+  display: none;
+}
+
+@font-face {
+  font-family: MeraPro;
+  src: url('./assets/fonts/MeraPro.otf');
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: Vamos;
+  src: url('./assets/fonts/vamos.otf');
+  font-weight: 500;
+  font-style: normal;
+}
+@font-face {
+  font-family: TanKulture;
+  src: url('./assets/fonts/TanKulture.otf');
+  font-weight: 500;
+  font-style: normal;
+}
+@font-face {
+  font-family: Akando;
+  src: url('./assets/fonts/Akando.otf');
+  font-weight: 200;
+  font-style: normal;
+}
+@font-face {
+  font-family: AllGenders;
+  src: url('./assets/fonts/AllGenders.otf');
+  font-weight: 500;
+  font-style: normal;
+}
+@font-face {
+  font-family: LTSuperior;
+  src: url('./assets/fonts/LTSuperior.otf');
+  font-weight: 500;
+  font-style: normal;
+}
+@font-face {
+  font-family: Epicpro;
+  src: url('./assets/fonts/epicpro.otf');
+  font-weight: 500;
+  font-style: normal;
+}
+@font-face {
+  font-family: Gilroy;
+  src: url('./assets/fonts/Gilroy.ttf');
+  font-weight: 500;
+  font-style: normal;
+}
+@font-face {
+  font-family: Manrope;
+  src: url('./assets/fonts/manrope.otf');
+  font-weight: 400;
+  font-style: normal;
+}
