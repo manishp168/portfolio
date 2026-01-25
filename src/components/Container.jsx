@@ -1,7 +1,7 @@
 import React from "react";
 
 const Container = ({ children }) => {
-  return <div className="h-screen w-full font-['Manrope',_sans-serif]">
+  return <div className="h-screen w-full ">
     
 
 

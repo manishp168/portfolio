@@ -5,10 +5,12 @@ import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
 import Container from "./components/Container";
 import About from "./components/About";
+import Manish from "./Manish";
 
 function App() {
   return (
     <Container>
+      {/* <Manish /> */}
       <Navbar />
       <Hero />
       {/* <About /> */}

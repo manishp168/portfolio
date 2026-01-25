@@ -4,9 +4,9 @@ import React from "react";
 
 function Sidebar({ isOpen, navItems }) {
   const socialLinks = [
-    { name: "GitHub", href: "https://github.com", icon: <Github /> },
-    { name: "LinkedIn", href: "https://linkedin.com", icon: <Linkedin /> },
-    { name: "Twitter", href: "https://twitter.com", icon: <Twitter /> },
+    { name: "GitHub", href: "https://github.com/manishchoudharyy", icon: <Github /> },
+    { name: "LinkedIn", href: "https://www.linkedin.com/in/manish-choudhary-3ba00037b/", icon: <Linkedin /> },
+    { name: "Twitter", href: "https://x.com/mChoudhary74", icon: <Twitter /> },
   ];
 
   // Sidebar container animation (top se slide-in)
@@ -51,7 +51,7 @@ function Sidebar({ isOpen, navItems }) {
                 <motion.span
                   key={index}
                   variants={itemVariants}
-                  className="hover:text-amber-500 transition-colors duration-200 border-b border-neutral-700/70 text-sm py-3"
+                  className="hover:text-amber-500 transition-colors duration-200 border-b border-neutral-700/70 text-sm py-3 cursor-pointer"
                 >
                   <a href={link.href}>{link.name}</a>
                 </motion.span>

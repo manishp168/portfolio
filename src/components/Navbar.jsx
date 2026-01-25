@@ -64,7 +64,7 @@ const Navbar = () => {
           {navLinks.map((link, index) => (
             <motion.li
               key={index}
-              className="hover:text-amber-500 border-b border-b-transparent hover:border-b hover:border-b-amber-500 transition-colors duration-200"
+              className="hover:text-amber-500 border-b border-b-transparent hover:border-b hover:border-b-amber-500 transition-colors duration-200 "
             >
               <a href={link.href}>{link.name}</a>
             </motion.li>

@@ -1,6 +1,8 @@
 import { motion } from "motion/react";
 import myImage from "../assets/manish.jpg";
 import myImagePng from "../assets/test.png";
+import TextType from "./TextType";
+import { FileText, SquareArrowOutUpRight } from "lucide-react";
 
 export default function Hero() {
   // Container + Item Variants
@@ -29,10 +31,10 @@ export default function Hero() {
       variants={container}
       initial="hidden"
       animate="show"
-      className="h-full w-full px-6 py-12 lg:px-20 flex flex-col md:flex-row items-center justify-center md:justify-between gap-10 pt-20 md:pt-24 relative "
+      className="h-full w-full px-6 py-12 lg:px-20 flex flex-col-reverse md:flex-row items-center justify-center md:justify-between gap-10 pt-20 md:pt-24 relative "
     >
       {/* Mobile BG Image */}
-      <div className="md:hidden absolute h-full w-full top-0 left-0 -z-10 bg-neutral-950">
+      <div className="hidden absolute h-full w-full top-0 left-0 -z-10 bg-neutral-950">
         <img
           src={myImagePng}
           alt="Manish Choudhary"
@@ -43,38 +45,56 @@ export default function Hero() {
       {/* Left Content */}
       <motion.div
         variants={container}
-        className="md:flex-1 flex flex-col gap-3 md:gap-2 text-left md:text-left"
+        className="md:flex-1 flex flex-col gap-3 md:gap-2 text-center md:text-left"
       >
         <motion.div variants={item}>
-          <p className="font-['LTSuperior',_sans-serif] text-base sm:text-lg text-emerald-200">
+          <p className="font-['LTSuperior',_sans-serif] text-base sm:text-lg text-emerald-200 hidden md:block">
             Hi there, I'm
           </p>
           <h1 className="font-['Epicpro',_sans-serif] text-4xl sm:text-3xl md:text-5xl lg:text-5xl xl:text-6xl text-white font-normal leading-tight tracking-wide drop-shadow-[2px_2px_0_rgba(0,0,0,0.6)]">
+            <span className="md:hidden text-amber-400 font-['LTSuperior',_sans-serif] font-bold text-3xl">Hii, I'm </span>
             Manish Choudhary
           </h1>
         </motion.div>
 
         <motion.h2
           variants={item}
-          className="text-gray-100 text-2xl sm:text-2xl lg:text-3xl mt-2 font-medium"
+          className="text-amber-300 text-3xl sm:text-3xl lg:text-3xl mt-2 font-medium"
         >
-          Full Stack Developer
+          <TextType 
+  text={["Software Engineer", "Full Stack Developer"]}
+  typingSpeed={75}
+  pauseDuration={1500}
+  showCursor
+  cursorCharacter=""
+  deletingSpeed={50}
+  variableSpeedEnabled={false}
+  variableSpeedMin={60}
+  variableSpeedMax={120}
+  cursorBlinkDuration={0.5}
+/>
         </motion.h2>
 
         <motion.p
           variants={item}
-          className="mt-4 font-['Manrope'] text-neutral-300/80 md:text-neutral-400 text-[18px] leading-7 max-w-xl lg:mx-0"
+          className="mt-4 text-neutral-400 md:text-neutral-400 text-[18px] leading-7 max-w-xl lg:mx-0 font-medium font-['',_sans-serif] "
         >
-          I love transforming ideas into seamless digital experiences—combining
-          design, logic, and innovation to deliver meaningful solutions.
+         {/* Full Stack Developer specializing in modern web applications using JavaScript, Node.js, and React. I build scalable, high-performance solutions with AI integration and seamless user experiences. */}
+         Full Stack Developer building modern, scalable web applications with JavaScript, Node.js, and React, with a focus on AI integration and seamless user experiences.
         </motion.p>
 
         <motion.div
           variants={item}
-          className="flex flex-wrap items-center justify-left md:justify-start gap-4 mt-6"
+          className="flex flex-wrap items-center justify-center md:justify-start gap-4 mt-6"
         >
-          <button className="border border-neutral-600 px-6 py-3 bg-gradient-to-t from-neutral-800 to-neutral-950 rounded-md hover:from-neutral-800 hover:to-neutral-700 transition-all duration-700 cursor-pointer">
-            Download CV
+          {/* bg-gradient-to-t from-neutral-800 to-neutral-950 rounded-md hover:from-neutral-900 hover:to-neutral-700 */}
+          <button className="px-6 py-2.5 rounded-md  bg-gray-200 font-medium  hover:bg-gray-200/80 text-black transition-all duration-300 cursor-pointer flex items-center justify-center gap-1">
+            <FileText size={16}/>
+            View Resume
+          </button>
+          <button className="px-6 py-2.5 rounded-md  bg--200 font-medium  hover:bg-gray-200/10 text-white transition-all duration-300 cursor-pointer outline outline-gray-600/50 shadow-s flex items-center justify-center gap-1">
+          <SquareArrowOutUpRight size={16}/>
+            Let's Connect
           </button>
         </motion.div>
       </motion.div>
@@ -82,7 +102,7 @@ export default function Hero() {
       {/* Right Image */}
       <motion.div
         variants={item}
-        className="hidden md:flex w-64 sm:w-64 md:w-[300px] lg:w-[380] xl:w-[400px] aspect-square rounded-[46%_54%_67%_33%_/_31%_48%_52%_69%] overflow-hidden dark:border-white"
+        className=" md:flex w-64 h-64 rounded-full sm:w-64 md:h-auto md:w-[300px] lg:w-[380] xl:w-[400px] aspect-square md:rounded-[46%_54%_67%_33%_/_31%_48%_52%_69%] overflow-hidden dark:border-white "
       >
         <img
           src={myImage}
